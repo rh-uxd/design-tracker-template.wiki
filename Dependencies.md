@@ -16,3 +16,5 @@ The following are installed as part of the installation process:
 - [Font Awesome](http://fontawesome.io/) (4.7.0)
 - [PatternFly-sass](https://github.com/patternfly/patternfly-sass) (3.23.2)
 - [jQuery](https://jquery.com/) (3.2.1)
+
+A full list of dependencies can be found in our [repo insights](https://github.com/rh-uxd/design-tracker-template/network/dependencies).
