@@ -5,7 +5,7 @@ In order to run the Design Tracker Template, you will need the following install
   - 6.12.0 or higher
 - [Ruby](https://www.ruby-lang.org/en/)
   - 2.4.2 or higher
-    - if you are on macOS, you will need to install either [rbenv](https://github.com/rbenv/rbenv) or [rvm](https://rvm.io/rvm/install) to use a different version than what comes with your system.
+    - we recommend using [rbenv](https://github.com/rbenv/rbenv) or [rvm](https://rvm.io/rvm/install) to control your version of Ruby.
 - [Gem](https://rubygems.org/)
   - 2.6.13 or higher
 - [Jekyll](https://jekyllrb.com/)
